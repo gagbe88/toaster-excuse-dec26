@@ -4,7 +4,7 @@ from pathlib import Path
 
 EXCUSE = (
     "You cranked me to six and wandered off to scroll, so I burned your toast "
-    "to match the crumb tray you have not emptied since March."
+    "to the exact shade of the crumb tray you have not emptied since March."
 )
 
 
